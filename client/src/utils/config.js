@@ -9,7 +9,10 @@ const __dirname = path.dirname(__filename);
 const CONFIG_DIR = path.join(process.env.HOME || '/root', '.docforge');
 const CONFIG_FILE = path.join(CONFIG_DIR, 'config.json');
 
-const DEFAULT_SERVER_URL = 'http://ip.lubu.biz.id:45557';
+// Default to a local server so source code is never sent to a third-party host
+// without an explicit opt-in. A hosted or remote endpoint can be configured with
+// `docforge set-server <url>` or DOCFORGE_SERVER_URL.
+const DEFAULT_SERVER_URL = process.env.DOCFORGE_SERVER_URL || 'http://localhost:8000';
 
 export function getConfig() {
   try {

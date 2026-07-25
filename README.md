@@ -1,8 +1,14 @@
 # DocForge
 
+[![CI](https://github.com/ptraxzy/docforge/actions/workflows/ci.yml/badge.svg)](https://github.com/ptraxzy/docforge/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 **AI-Powered Documentation Generator — Open Source & Self-Hostable**
 
 DocForge is a production-ready documentation generation tool that uses AI to automatically scan your codebase and create high-quality documentation. It features a Node.js CLI client with a premium static website builder and a FastAPI backend server compatible with any OpenAI-compatible LLM.
+
+> **Privacy by default:** DocForge now points to `http://localhost:8000` unless you explicitly configure another endpoint. Review your chosen AI provider's data policy before sending source code to it.
 
 ---
 
@@ -132,6 +138,20 @@ DocForge works out of the box with any OpenAI-compatible API:
 | **OpenAI** | `https://api.openai.com/v1` | Cloud API |
 | **OpenRouter** | `https://openrouter.ai/api/v1` | Aggregated services |
 | **Groq** | `https://api.groq.com/openai/v1` | Fast inference |
+
+---
+
+## Community and project health
+
+DocForge is built in public and welcomes maintainers, documentation writers, and developers.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) for local setup and pull-request guidelines.
+- Report reproducible problems or propose features in [GitHub Issues](https://github.com/ptraxzy/docforge/issues).
+- Read [SECURITY.md](SECURITY.md) before reporting a vulnerability.
+- See [ROADMAP.md](ROADMAP.md) for current priorities.
+- All participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Useful contributions include provider setup examples, tests, framework templates, documentation improvements, and fixes that make self-hosting easier.
 
 ---
 

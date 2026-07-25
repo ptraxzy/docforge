@@ -149,6 +149,7 @@ DocForge is built in public and welcomes maintainers, documentation writers, and
 - Report reproducible problems or propose features in [GitHub Issues](https://github.com/ptraxzy/docforge/issues).
 - Read [SECURITY.md](SECURITY.md) before reporting a vulnerability.
 - See [ROADMAP.md](ROADMAP.md) for current priorities.
+- See [ADOPTERS.md](ADOPTERS.md) to share a public project that uses DocForge.
 - All participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 Useful contributions include provider setup examples, tests, framework templates, documentation improvements, and fixes that make self-hosting easier.

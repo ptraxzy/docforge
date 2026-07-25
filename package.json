@@ -2,9 +2,12 @@
   "name": "docforge-project",
   "version": "0.4.11",
   "private": true,
-  "description": "DocForge root wrapper for easy execution",
+  "description": "Open-source, self-hostable AI documentation generator",
+  "repository": "https://github.com/ptraxzy/docforge",
   "scripts": {
     "generate": "npm --prefix client install && node client/src/index.js generate",
-    "serve": "npm --prefix client install && node client/src/index.js serve"
+    "serve": "npm --prefix client install && node client/src/index.js serve",
+    "test": "npm --prefix client test",
+    "check": "npm --prefix client run check && python3 -m compileall -q server"
   }
 }
